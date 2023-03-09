@@ -2,7 +2,7 @@
 1. git flow 따라서 진행 (feature/function1 처럼 브랜치 생성해서 개발)
 2. Issues 작성 필수
 3. 💥push전 rebase 필수!!!
-    * [Rebase 하는 방법](https://github.com/KDT3-miniproject-team1/backend/wiki/Rebase-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0---%EC%9D%B8%ED%85%94%EB%A6%AC%EC%A0%9C%EC%9D%B4-%EB%B2%84%EC%A0%84)
+    * [Rebase 하는 방법](https://github.com/KDT3-final-project-team2/backend/wiki/Rebase-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0---%EC%9D%B8%ED%85%94%EB%A6%AC%EC%A0%9C%EC%9D%B4-%EB%B2%84%EC%A0%84)
 4. PR 작성후 slack에 확인 요청
 5. 누군가 확인 후 리뷰가 달리면 수정 및 본인이 merge 하기
 # 그 외 규칙
