@@ -1,6 +1,6 @@
 # 미니프로젝트 1팀 백엔드 GitHub 규칙
 1. git flow 따라서 진행 (feature/function1 처럼 브랜치 생성해서 개발)
-2. Issues 작성 필수
+2. Issues 작성 필수 (issue 번호 commit 앞에 달기)
 3. 💥push전 rebase 필수!!!
     * [Rebase 하는 방법](https://github.com/KDT3-final-project-team2/backend/wiki/Rebase-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0---%EC%9D%B8%ED%85%94%EB%A6%AC%EC%A0%9C%EC%9D%B4-%EB%B2%84%EC%A0%84)
 4. PR 작성후 slack에 확인 요청
