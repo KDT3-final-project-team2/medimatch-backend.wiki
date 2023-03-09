@@ -10,7 +10,8 @@
 * 그리고 수정 후 따로 commit msg에 entity 수정이라고 별도로 작성할 것
 * application-local.properties 작성해서 사용할 것
     * [사용 방법](https://github.com/KDT3-miniproject-team1/backend/wiki/application-local.properties-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
-
+* Response DTO에 결과값 감싸서 출력하기
+    * [global dto](https://github.com/KDT3-final-project-team2/backend/wiki/Global-DTO)
+# tip
 [fork후 브랜치 생성 방법](https://github.com/KDT3-final-project-team2/backend/wiki/fork%ED%9B%84-%EB%B8%8C%EB%9E%9C%EC%B9%98%EC%83%9D%EC%84%B1%EA%B7%9C%EC%B9%99)
 
-[global dto](https://github.com/KDT3-final-project-team2/backend/wiki/Global-DTO)
