@@ -9,7 +9,7 @@
 * entity는 언제든지 수정 가능하나 반드시 수정이 있겠다고 알림 필수
 * 그리고 수정 후 따로 commit msg에 entity 수정이라고 별도로 작성할 것
 * application-local.properties 작성해서 사용할 것
-    * [사용 방법](https://github.com/KDT3-miniproject-team1/backend/wiki/application-local.properties-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
+    * [사용 방법](https://github.com/KDT3-final-project-team2/backend/wiki/application-local.properties-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 * Response DTO에 결과값 감싸서 출력하기
     * [global dto](https://github.com/KDT3-final-project-team2/backend/wiki/Global-DTO)
 # tip
