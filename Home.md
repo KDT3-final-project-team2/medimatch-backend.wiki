@@ -1,4 +1,4 @@
-# 미니프로젝트 1팀 백엔드 GitHub 규칙
+# 파이널프로젝트 2팀 백엔드 GitHub 규칙
 1. git flow 따라서 진행 (feature/function1 처럼 브랜치 생성해서 개발)
 2. Issues 작성 필수 (issue 번호 commit 앞에 달기)
 3. 💥push전 rebase 필수!!!
