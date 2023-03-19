@@ -36,7 +36,7 @@ stringRedisTemplate.delete(key);
 
 
 
-예시:
+# 예시:
 ```
 
 @RestController
