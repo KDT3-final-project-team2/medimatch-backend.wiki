@@ -67,5 +67,16 @@ public class ExampleController {
     public String get() {
         return stringRedisTemplate.opsForValue().get("key");
     }
+
+    @PutMapping("/update")
+    public ResponseEntity<Void> updateValue(@RequestParam String key, @RequestParam String value) {
+        Boolean exists = stringRedisTemplate.hasKey(key);
+        if (exists) {
+            stringRedisTemplate.opsForValue().set(key, value);
+            return ResponseEntity.ok().build();
+        } else {
+            return ResponseEntity.notFound().build();
+        }
+    }
 }
 ```
