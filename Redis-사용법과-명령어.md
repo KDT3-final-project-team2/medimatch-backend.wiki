@@ -38,34 +38,23 @@ stringRedisTemplate.delete(key);
 
 # 예시:
 ```
-
 @RestController
-public class ExampleController {
+@RequestMapping("/redis")
+public class RedisController {
 
-    private final StringRedisTemplate stringRedisTemplate;
+    @Autowired
+    private StringRedisTemplate stringRedisTemplate;
 
-    public ExampleController(StringRedisTemplate stringRedisTemplate) {
-        this.stringRedisTemplate = stringRedisTemplate;
-    }
-
-    @GetMapping("/set")
-    public void set() {
-        stringRedisTemplate.opsForValue().set("key", "value");
-    }
-
-    @GetMapping("/set")
-    public void set(int duration) {
-        stringRedisTemplate.opsForValue().set("key", "value", Duration.ofMinutes(duration));
-    }
-
-    @GetMapping("/setifabsent")
-    public void setIfAbsent() {
-        stringRedisTemplate.opsForValue().setIfAbsent("key", "value");
+    @PostMapping("/set")
+    public ResponseEntity<Void> setValue(@RequestParam String key, @RequestParam String value) {
+        stringRedisTemplate.opsForValue().set(key, value);
+        return ResponseEntity.ok().build();
     }
 
     @GetMapping("/get")
-    public String get() {
-        return stringRedisTemplate.opsForValue().get("key");
+    public ResponseEntity<String> getValue(@RequestParam String key) {
+        String value = stringRedisTemplate.opsForValue().get(key);
+        return ResponseEntity.ok(value);
     }
 
     @PutMapping("/update")
@@ -77,6 +66,31 @@ public class ExampleController {
         } else {
             return ResponseEntity.notFound().build();
         }
+    }
+
+    @DeleteMapping("/delete")
+    public ResponseEntity<Void> deleteKey(@RequestParam String key) {
+        stringRedisTemplate.delete(key);
+        return ResponseEntity.ok().build();
+    }
+
+    @GetMapping("/keys")
+    public ResponseEntity<Set<String>> getAllKeys() {
+        Set<String> keys = stringRedisTemplate.keys("*");
+        return ResponseEntity.ok(keys);
+    }
+
+    @GetMapping("/values")
+    public ResponseEntity<List<String>> getAllValues() {
+        Set<String> keys = stringRedisTemplate.keys("*");
+        List<String> values = stringRedisTemplate.opsForValue().multiGet(keys);
+        return ResponseEntity.ok(values);
+    }
+
+    @GetMapping("/exists")
+    public ResponseEntity<Boolean> keyExists(@RequestParam String key) {
+        Boolean exists = stringRedisTemplate.hasKey(key);
+        return ResponseEntity.ok(exists);
     }
 }
 ```
