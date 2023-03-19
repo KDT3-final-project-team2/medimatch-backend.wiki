@@ -1,3 +1,6 @@
+# 참고자료
+https://wookgu.tistory.com/26
+
 # 설정
 application.properties 에 아래 항목 추가한 후, <br>
 spring.redis.host= <br>
