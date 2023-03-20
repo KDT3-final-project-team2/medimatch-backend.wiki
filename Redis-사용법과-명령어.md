@@ -1,6 +1,11 @@
+
+
 # 참고자료
 https://wookgu.tistory.com/26<br>
 https://velog.io/@nuri00/EC2%EC%97%90-redis-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0
+
+# Gradle 설정
+implementation 'org.springframework.boot:spring-boot-starter-data-redis'
 
 # 설정
 application.properties 에 아래 항목 추가한 후, <br>
